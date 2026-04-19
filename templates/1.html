@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <title>Home</title>
+      <meta name="description" content="">
+      <meta name="keywords" content="">
+      <!-- Always force latest IE rendering engine -->
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <!-- Mobile Specific Meta -->
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <!-- Favicon -->
+      <link rel="shortcut icon" href="static/images/favicon.ico" type="image/x-icon">
+      <!-- Custom style CSS -->
+      <link rel="stylesheet" href="static/css/style.css">
+      <!-- Responsive CSS -->
+      <link rel="stylesheet" href="static/css/responsive.css">
+
+      <style>
+         ul {
+           list-style-type: none;
+           margin: 0;
+           padding: 0;
+           overflow: hidden;
+           background-color: #333;
+         }
+         
+         li {
+           float: left;
+         }
+         
+         li a {
+           display: block;
+           color: white;
+           text-align: center;
+           padding: 14px 16px;
+           text-decoration: none;
+         }
+         
+         li a:hover:not(.active) {
+           background-color: #111;
+         }
+         
+         .active {
+           background-color: #04AA6D;
+         }
+         </style>
+
+   </head>
+   <body>
+
+      <!-- ====== Preloader ====== -->
+      <div id="preload">
+         <img src="static/images/preload.png" alt="">
+      </div>
+      <!-- ======End Preloader ====== -->
+
+      <div class="wrapper" id="home">
+
+         <!-- ====== Header ====== -->
+         <header>
+            <div class="wrapper-header-top">
+               <div class="header-top-content container flex">
+                  
+                  <ul class="social-link flex">
+                     <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                     <li><a href="#"><i class="fa-brands fa-x-twitter"></i></a></li>
+                     <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                     <li><a href="#"><i class="fa-brands fa-dribbble"></i></a></li>
+                  </ul>
+               </div>
+               <!--/.header-top-content-->
+            </div>
+            <!--/.wrapper-header-top-->
+            <div class="wrapper-header-bottom">
+               <div class="header-bottom-content container flex">
+                  <a href="#home" id="logo"><img src="static/images/logo.png" alt=""></a>
+                  <nav>
+                     
+                     <ul class="active">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="/logon">Signup</a></li>
+                        
+                     </ul>
+                  </nav>
+                 
+               </div>
+               <!--/header-bottom-content-->
+            </div>
+            <!--/.wrapper-header-bottom-->
+         </header>
+         <!-- ====== End Header ====== -->
+
+         <main>
+
+            <!-- ====== Header Content ====== -->
+            <div class="wrapper-header-content flex">
+               <div class="header-content container">
+                  <span class="suptitle">Welcome to Dashboard</span>
+                  <h1>Tomato Quality <br> Detection and Classification using Yolo</h1>
+               </div>
+               <!--/.header-content-->
+            </div>
+            <!-- ====== End Header Content ====== -->
+            <br><br><br>
+            <!-- ====== About Us ====== -->
+            <section id="aboutus">
+               <div class="wrapper-aboutus container ptb flex">
+                  <div class="aboutus-content">
+                     <span class="suptitle">About </span>
+                     
+                     <p>Laboro Tomato is an image dataset of growing tomatoes at different stages of their ripening which is designed for object detection and instance segmentation tasks. We also provide two subsets of tomatoes separated by size. Dataset was gathered at a local farm with two separate cameras with its different resolution and image quality.</p>
+                     <p>fully_ripened - complitely red color and ready to be harvested. Filled with red color on 90%* or more</p>
+                     <p>half_ripened - greenish and needs time to ripen. Filled with red color on 30-89%*</p>
+                     <p>green - complitely green/white, sometimes with rare red parts. Filled with red color on 0-30%*</p>
+                     <p>YOLO (You Only Look Once) is a real-time object detection algorithm developed by Joseph Redmon and Ali Farhadi in 2015. It is a single-stage object detector that uses a convolutional neural network (CNN) to predict the bounding boxes and class probabilities of objects in input images.</p>
+                  </div>
+                  <!--/aboutus-content-->
+                  <div class="aboutus-img">
+                     <img src="static/images/aboutus.png" alt="">
+                     <div class="experiense align-center">
+                        
+                        <p>Tomato Farming</p>
+                     </div>
+                  </div>
+                  <!--/.aboutus-img-->
+               </div>
+               <!--/wrapper-aboutus-->
+            </section>
+            <!-- ====== End About Us ====== -->
+
+            
+            
+         </main>
+         <br><br><br>
+         <!-- ====== Contact ====== -->
+         <footer id="contact">
+            <div class="copyright align-center">
+               <p>Copyright &copy; All rights reserved.</p>
+            </div>
+            <!--/.copyright-->
+         </footer>
+         <!-- ====== End Contact ====== -->
+
+      </div>
+      <!--/.wrapper-->
+
+      <!-- ====== Scroll Top ====== -->
+      <a id="scroll-top" class="btn"   href="#"><i class="fa-solid fa-arrow-up-long"></i></a>
+      <!-- ====== jQuery ====== -->
+      <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+      <!-- ====== Waypoints ====== -->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/2.0.3/waypoints.min.js"></script>
+      <!-- ====== Counter Up ====== -->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/Counter-Up/1.0.0/jquery.counterup.min.js"></script>
+      <!-- ====== Custom js ======  -->
+      <script src="static/js/script.js"></script>
+   </body>
+</html>
