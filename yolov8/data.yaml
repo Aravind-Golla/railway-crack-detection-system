@@ -1,0 +1,13 @@
+train: /content/drive/MyDrive/yolo_projects/6/yolov8/train/images
+val: /content/drive/MyDrive/yolo_projects/6/yolov8/valid/images
+
+
+nc: 5
+names: ['Cracks', 'Rails', 'Scars', 'breaks', 'lightbands']
+
+roboflow:
+  workspace: dataset-aq7x0
+  project: rail-surface-defects-flrty
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/dataset-aq7x0/rail-surface-defects-flrty/dataset/2
